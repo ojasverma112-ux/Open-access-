@@ -1,4 +1,4 @@
-import {plans,choices} from './discovery.mjs';
+import {plans,choices} from './discovery.mjs?release=3.0.1';
 export const $=id=>document.getElementById(id);
 export function saveFile(name,data){
  const a=document.createElement('a');

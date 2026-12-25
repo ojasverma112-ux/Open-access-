@@ -1,4 +1,4 @@
-import { categories, platforms } from './catalog.mjs';
+import { categories, platforms } from './catalog.mjs?release=3.0.1';
 
 export function searchTools(tools, { query = '', category = 'All', platform = 'All', savedOnly = false, saved = [], sort = 'recommended' } = {}) {
   const tokens = query.toLowerCase().trim().split(/\s+/).filter(Boolean);

@@ -1,5 +1,5 @@
-import {$,saveFile,storage} from './extras.mjs';
-import {count,color,convert,units} from './math.mjs';
+import {$,saveFile,storage} from './extras.mjs?release=3.0.1';
+import {count,color,convert,units} from './math.mjs?release=3.0.1';
 if(storage('theme')==='dark')document.documentElement.classList.add('dark');
 $('resize').onclick=async()=>{
  const file=$('file').files[0],w=$('width').valueAsNumber;

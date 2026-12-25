@@ -87,7 +87,7 @@ Additional desktop availability was matched against [Homebrew casks](https://for
 
 ### Offline and release checks
 
-Serve on localhost or HTTPS. Wait for the offline status in About, then use your browser's install command where available. Offline storage includes only the site, tools and catalogue. Third-party sites and installers require a connection. Change the cache version in sw.js with each release, including data-only updates. Close old tabs to activate the next worker.
+Serve on localhost or HTTPS. Wait for the offline status in About, then use your browser's install command where available. Offline storage includes only the site, tools and catalogue. Third-party sites and installers require a connection. Change the release in sw.js and matching release query strings in HTML and module imports for each update. Reload existing tabs after activation.
 
 Run python3 export.py after editing the catalogue, then npm run check and python3 tests/browser.py. Set TEST_CHROMIUM to a local Chromium executable if needed. Run python3 check_links.py on trusted data. The weekly workflow reports inaccessible URLs and fails on HTTP 404 or 410. Rate limits and network errors need manual review. For workflow deployment choose GitHub Actions under Settings → Pages and manually run Publish OpenAccess from main after checks pass. This is an alternative to branch hosting.
 

@@ -1,7 +1,7 @@
-import { tools, categories, platforms } from './catalog.mjs';
-import { discover as searchTools } from './discovery.mjs';
-import { setup } from './extras.mjs';
-import { readSaved, toggleSaved, validateSuggestion } from './core.mjs';
+import { tools, categories, platforms } from './catalog.mjs?release=3.0.1';
+import { discover as searchTools } from './discovery.mjs?release=3.0.1';
+import { setup } from './extras.mjs?release=3.0.1';
+import { readSaved, toggleSaved, validateSuggestion } from './core.mjs?release=3.0.1';
 
 const $ = id => document.getElementById(id);
 const make = (tag, cls, text) => {

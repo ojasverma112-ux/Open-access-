@@ -1,5 +1,9 @@
 # Release history
 
+## 3.0.1 · 2026-12-25
+
+- Fetch assets under a shared release version to prevent older browser caches mixing incompatible modules and catalogue data. Activate the new cache immediately without interrupting open editors.
+
 ## 3.0.0 · 2026-12-25
 
 - Added 224 listings, package licence evidence, desktop availability records and project download links.
