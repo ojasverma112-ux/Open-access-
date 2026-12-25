@@ -1,12 +1,11 @@
-# Code of Conduct
+# Code of conduct
 
-We want OpenAccess to be welcoming and constructive.
+OpenAccess aims to be a welcoming, constructive learning project.
 
-Participants should:
-- Be respectful and patient.
-- Critique ideas, not people.
-- Welcome beginners and explain technical feedback clearly.
-- Be honest about pricing, limitations, and evidence.
-- Avoid harassment, discrimination, spam, and personal attacks.
+- Treat others with respect, including beginners.
+- Discuss ideas and code rather than attacking people.
+- Be transparent about limitations and evidence.
+- Do not share private information, harass people, discriminate, or spam.
+- Do not submit misleading claims or unsafe links.
 
-Maintainers may remove content or contributions that violate these standards. For safety concerns, contact the repository owner privately through GitHub.
+Maintainers may remove content that violates these standards. For a sensitive concern, avoid posting details publicly. Use GitHub's private reporting facilities if available.

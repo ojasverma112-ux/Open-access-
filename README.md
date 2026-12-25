@@ -1,52 +1,66 @@
 # OpenAccess
 
-**A community-maintained directory of free and low-cost digital tools for learners, independent builders, and small teams.**
+A small, open-source directory of desktop software for learners, independent creators and everyday work. Find practical alternatives to paid software without creating an account or running a paid backend.
 
-OpenAccess helps people discover useful software without assuming they can afford several subscriptions. It is an independent community project, not an endorsement or guarantee that a third-party service will remain free.
+## What you can do
 
-## What is included
+- Search by task, tool name or familiar commercial product.
+- Filter by category and supported platform, and sort alphabetically.
+- Save a personal shortlist in your browser.
+- See official project links, relevant limitations and source-review dates.
+- Generate a structured resource proposal as a JSON download.
 
-- Searchable directory of AI, coding, design, learning, and productivity tools.
-- Pricing labels that distinguish free plans, free trials, and open-source software.
-- A “last checked” field to make pricing claims easier to audit.
-- A submission form that creates a suggested entry locally (no backend or data collection is configured yet).
-- Contribution guidance for correcting listings and adding resources.
+Each listing describes a freely available edition; optional cloud services, store releases, support and hardware may have separate costs. Suggested alternatives cover similar tasks, not guaranteed feature parity. Third-party policies and licences apply.
 
 ## Run locally
 
-Requires Node.js 18.17+.
+Requirements: Python 3 to serve the site, and Node.js 20+ for tests. There are no npm dependencies, accounts, API keys or build steps.
 
 ```bash
-npm install
-npm run dev
+python3 -m http.server 8000
 ```
 
-Open http://localhost:3000.
+Open [http://localhost:8000](http://localhost:8000).
 
-## Before publishing
+Or run `npm start`. Do not open index.html directly; ES modules require an HTTP origin.
 
-1. Review every resource and confirm its current pricing, terms, and availability.
-2. Replace the sample contact address in `CONTRIBUTING.md`.
-3. Configure a moderation process before accepting public submissions.
-4. Add tests and accessibility checks as the project grows.
-5. Do not add API keys or secrets to the repository.
+## Check the project
 
-## Data quality
+```bash
+npm run check
+```
 
-Listings are starter examples, not live-verified recommendations. Each entry includes a verification date placeholder. Check the provider's official pricing and terms before relying on a listing. A free tier may have usage limits, change without notice, or require a payment method.
+The check parses the JavaScript modules and runs unit tests for catalogue integrity, searching, filtering, local storage, sorting, and proposal input validation.
 
-## Roadmap
+## Data
 
-- [ ] Verify and expand the initial resource catalogue.
-- [ ] Add automated tests and CI.
-- [ ] Add a moderated server-side submission workflow.
-- [ ] Add language and accessibility improvements.
-- [ ] Invite external contributors and track feedback transparently.
+The catalogue lives in `src/catalog.mjs`, which exports a plain JavaScript array. It is intentionally easy to extend or reuse. Look for each entry's official `source` and `checked` date; that is the date the source description was reviewed, not a guarantee of current download availability or the result of installing every app. Confirm details on the official project pages before use.
+
+```text
+index.html             Page markup
+styles.css             Responsive styles
+src/catalog.mjs        Resource records and category definitions
+src/core.mjs           Search, saved-tool and proposal logic
+src/app.mjs            Interactive page
+tests/core.test.mjs    Dependency-free tests
+```
+
+## Publish
+
+This is a static website. To host with GitHub Pages, open this repository's Settings → Pages, select 'Deploy from a branch', and choose the main branch and root folder. Wait for GitHub to report successful deployment and show the URL.
+
+The source repository is public. A separate live website is available only after Pages or another static host is configured.
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md). All contributions should be respectful, useful, and evidence-based.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Use the resource proposal form to generate a draft or edit the catalogue directly. Submit proposals via a GitHub issue or pull request after checking official evidence. The site does not send submissions anywhere or claim that a draft has been received.
 
-## License
+## Privacy and security
 
-MIT. Third-party names and trademarks belong to their respective owners.
+OpenAccess has no analytics, accounts, server-side submissions or tracking scripts. Saved item IDs are stored on your device in local storage. A generated proposal is downloaded to your device and not automatically published.
+
+Report a security issue privately if a private reporting channel is available on GitHub. Do not include passwords, personal information or credentials in public issues or proposals.
+
+## Licence
+
+[MIT](LICENSE). Third-party product names belong to their respective owners; OpenAccess is independent and unaffiliated with the listed projects.

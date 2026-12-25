@@ -1,0 +1,31 @@
+name: Suggest or correct a resource
+description: Help improve the catalogue with official evidence.
+title: "[Resource]: "
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Official project website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Official evidence or licence page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Description, platforms, limitations and date reviewed
+      description: Explain what should change. Do not include personal information.
+    validations:
+      required: true

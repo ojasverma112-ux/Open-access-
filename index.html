@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Discover open-source desktop software for study, coding, design, media and everyday work.">
+  <title>OpenAccess — Software without the paywall</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="OpenAccess home"><span class="brand-mark" aria-hidden="true">oa.</span> openaccess</a>
+      <nav aria-label="Main navigation">
+        <a href="#directory">Directory</a><a href="#about">About</a><a href="https://github.com/ojasverma112-ux/Open-access-" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+      </nav>
+      <button class="button secondary" id="nav-saved" type="button" aria-pressed="false">Saved <span id="saved-count">0</span></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open-source software directory</p>
+        <h1>Good tools.<br><span>Open to everyone.</span></h1>
+        <p class="hero-copy">Discover free-to-download, open-source alternatives for learning, creating and getting things done. No account needed to explore.</p>
+        <a class="button primary" href="#directory">Find your next tool <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="hero-aside" aria-label="Directory information">
+        <div class="hero-aside-top"><span>THE OPENACCESS CATALOGUE</span><span class="big-arrow" aria-hidden="true">↗</span></div>
+        <strong id="hero-count">15</strong>
+        <p>Carefully selected desktop apps</p>
+        <div class="hero-line"></div>
+        <span>Official project links · No affiliate links</span>
+      </aside>
+    </section>
+    <section id="directory" class="directory">
+      <div class="section-title"><div><h2>Explore software</h2><p>Search by what you need, or by a familiar paid product.</p></div><a class="text-link" href="#suggest">Suggest a resource ↗</a></div>
+      <label class="sr-only" for="search">Search the directory</label>
+      <div class="search-field"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Try photo editing, Word or Python…" autocomplete="off"></div>
+      <div class="toolbar">
+        <div class="category-scroll" id="categories" aria-label="Category filters"></div>
+        <div class="select-group"><label for="platform">Platform</label><select id="platform"><option value="All">All platforms</option></select></div>
+        <div class="select-group"><label for="sort">Sort</label><select id="sort"><option value="recommended">Featured</option><option value="az">Name A–Z</option></select></div>
+      </div>
+      <div class="results-bar"><p id="results" role="status" aria-live="polite"></p><button id="reset" type="button" class="text-link">Reset filters</button></div>
+      <div id="cards" class="cards"></div>
+      <noscript><p>Enable JavaScript to search and filter the catalogue. You can also read the <a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/src/catalog.mjs">source catalogue</a> without JavaScript.</p></noscript>
+      <p class="fineprint">Listings refer to the free-to-download edition, not every optional service or store version. Compatibility and pricing may change. Always use the official site and review requirements before installing.</p>
+    </section>
+    <section class="contribute" id="suggest">
+      <div><p class="eyebrow">Help improve the catalogue</p><h2>Know a useful tool?</h2><p>Create a resource proposal with a link to the project's official evidence. Your draft stays on your device until you choose to share it.</p><a class="text-link" href="https://github.com/ojasverma112-ux/Open-access-/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribution guide ↗</a></div>
+      <form id="suggest-form">
+        <label for="tool-name">Tool name</label><input id="tool-name" name="name" required minlength="2" maxlength="80" placeholder="e.g. a useful open-source editor">
+        <label for="tool-url">Official website</label><input id="tool-url" name="website" type="url" required placeholder="https://">
+        <label for="tool-source">Official evidence / licence page</label><input id="tool-source" name="source" type="url" required placeholder="https://">
+        <label for="tool-category">Category</label><select id="tool-category" name="category" required><option value="">Select category</option></select>
+        <fieldset><legend>Supported platforms</legend><div class="checkboxes" id="tool-platforms"></div></fieldset>
+        <label for="tool-description">What does it do?</label><textarea id="tool-description" name="description" minlength="15" maxlength="400" required rows="3"></textarea>
+        <label for="tool-caveat">Limitations or optional costs</label><textarea id="tool-caveat" name="caveat" minlength="5" maxlength="300" required rows="2"></textarea>
+        <button class="button primary" type="submit">Download proposal (.json)</button>
+        <p id="form-status" role="status" class="form-status" aria-live="polite"></p>
+        <small>Do not include personal details, credentials or private information.</small>
+      </form>
+    </section>
+    <section id="about" class="about">
+      <h2>About OpenAccess</h2><p>OpenAccess is an independent, MIT-licensed directory of practical open-source software. Its data is kept in a readable, reusable catalogue. There are no accounts, ads, analytics or paid services in this site. Saved tools use local browser storage only.</p>
+      <p>Links lead to third-party projects; their own policies, licences and requirements apply. The listed alternatives solve similar tasks, but are not necessarily exact replacements.</p>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#">openaccess</a><p>Built for learners and independent creators.</p><a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT licence ↗</a></footer>
+</body>
+</html>
