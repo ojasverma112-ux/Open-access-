@@ -1,5 +1,11 @@
 # Release history
 
+## 3.0.0 · 2026-12-25
+
+- Added 224 listings, package licence evidence, desktop availability records and project download links.
+- Added Linux CPU, partial RAM and skill filters, toolkit preferences and GitHub issue drafts.
+- Added offline caching, page metadata, table headings, keyboard focus styles, browser checks and scheduled link review.
+
 ## 2.0.0 · 2026-12-25
 
 - Expanded to 100 entries with JSON and CSV downloads. Added task aliases, typo handling, filters and shareable URLs.

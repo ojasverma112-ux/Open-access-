@@ -39,7 +39,7 @@ The catalogue lives in `catalog.json`, which contains a JSON array. It is intent
 ```text
 index.html             Page markup
 styles.css             Responsive styles
-catalog.json        Resource records and category definitions
+catalog.json        Resource records
 src/core.mjs           Search, saved-tool and proposal logic
 src/app.mjs            Interactive page
 tests/core.test.mjs    Dependency-free tests
@@ -67,10 +67,30 @@ Report a security issue privately if a private reporting channel is available on
 
 ## Version 2
 
-Choose a platform first. This collection includes many Linux applications from the [KDE directory](https://apps.kde.org/). Platforms are a conservative subset of available builds. Check the linked project for release status, exact licensing, hardware and OS requirements. An empty licence field means the exact licence has yet to be recorded. Offline picks refer to common local tasks after installation. Beginner picks are editorial suggestions.
+Choose a platform first. This collection includes many Linux applications from the [KDE directory](https://apps.kde.org/). Platforms are a conservative subset of available builds. Check the linked project for release status, exact licensing, hardware and OS requirements. Offline picks refer to common local tasks after installation. Beginner picks are editorial suggestions.
 
 Select Compare on up to three cards. Share the URL or export a text table. Use Build a toolkit to pick a goal and desktop OS. Save one kit per goal and platform in this browser, or download a checklist. Search terms and selected comparisons appear in shared URLs. Bookmarks stay local.
 
 [Utilities](desk.html) run locally, including a basic Markdown preview and a JSON formatter using JavaScript number precision. [First projects](guides.html) walk through five common tasks.
 
 Run browser checks with Python Playwright, Chromium and WebKit installed using `python3 tests/browser.py`. The workflow runs this after unit tests. Emulated screen sizes cannot establish physical device compatibility.
+
+## Version 3.0
+
+The directory includes 324 listings. Search also matches licence names. Choose a Linux processor to see matching Flatpak builds. Choosing Windows or macOS clears that filter. Memory filtering uses the documented baseline for five apps, with workload details in each card. Unknowns are excluded. Advanced and beginner lists are editorial selections. The toolkit ranks preferred apps first and warns when the preference is unconfirmed. Saving replaces the same goal and platform combination.
+
+### Sources and limits
+
+The 2026-12-25 import used [Flathub x86_64](https://dl.flathub.org/repo/appstream/x86_64/appstream.xml.gz) and [ARM64](https://dl.flathub.org/repo/appstream/aarch64/appstream.xml.gz) AppStream data for package IDs, summaries and project licences. Where unavailable, the [Arch extra database](https://geo.mirror.pkgbuild.com/extra/os/x86_64/extra.db) supplied package licences. Showfoto uses its parent digiKam package. A distribution may list multiple component licences. The original software and third-party metadata retain their respective terms. Follow the evidence links for the precise release.
+
+Additional desktop availability was matched against [Homebrew casks](https://formulae.brew.sh/api/cask.json) and [Scoop Extras](https://github.com/ScoopInstaller/Extras). Package names and homepage matches can be imperfect. Original platform tags are retained. The package links are separate from publisher downloads. Check your operating system version, graphics support and optional service fees with the publisher. No installation tests were performed. Offline means at least one core task works locally. An unset flag means unconfirmed.
+
+### Offline and release checks
+
+Serve on localhost or HTTPS. Wait for the offline status in About, then use your browser's install command where available. Offline storage includes only the site, tools and catalogue. Third-party sites and installers require a connection. Change the cache version in sw.js with each release, including data-only updates. Close old tabs to activate the next worker.
+
+Run python3 export.py after editing the catalogue, then npm run check and python3 tests/browser.py. Set TEST_CHROMIUM to a local Chromium executable if needed. Run python3 check_links.py on trusted data. The weekly workflow reports inaccessible URLs and fails on HTTP 404 or 410. Rate limits and network errors need manual review. For workflow deployment choose GitHub Actions under Settings → Pages and manually run Publish OpenAccess from main after checks pass. This is an alternative to branch hosting.
+
+### Contributing from the site
+
+Prepare a proposal, then follow the review link to GitHub. The draft fields travel in the URL when opened. Review their contents before submitting. Public issues require GitHub sign-in. Download JSON instead to keep a local draft. Select a tool title to report a correction.

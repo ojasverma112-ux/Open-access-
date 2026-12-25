@@ -33,3 +33,7 @@ See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Report listing errors through a Gi
 - Leave unconfirmed offline or licence fields null. Use an empty alternatives array if no close match exists.
 - Check external links manually and refresh dates individually. Revisit entries after 90 days. Report broken links through the listing page.
 - Regenerate the CSV with `python3 export.py` and run the checks before merging.
+
+## Version 3 review
+
+Include licenseSource and download as HTTPS links. Use officialDownload only for a publisher page. Add windowsSource and macSource for package evidence when available. Use an empty string for unknown optional URLs and an empty linuxCPU list when no Flatpak architecture is known. Leave minRAM null unless requirements and hardwareNote document the workload and source. Update the RAM coverage count in index.html. Regenerate catalog.csv, bump the cache version in sw.js and run the checks described in README.md.

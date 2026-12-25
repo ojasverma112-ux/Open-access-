@@ -34,10 +34,10 @@ export function setup(tools){
   show('Compare tools');
   const list=selected.map(byId);
   if(!list.length){body.textContent='Tick Compare on up to three cards, then return here.';return}
-  const fields=[['Tool',t=>t.name],['Best for',t=>t.description],['Platforms',t=>t.platforms.join(', ')],['Offline core tasks',t=>t.offline?'Yes':'Unconfirmed'],['Licence',t=>t.license||'Check project'],['Limitations',t=>t.caveat],['Reviewed',t=>t.checked],['Source',t=>t.source]];
+  const fields=[['Tool',t=>t.name],['Best for',t=>t.description],['Platforms',t=>t.platforms.join(', ')],['Offline core tasks',t=>t.offline?'Yes':'Unconfirmed'],['Linux builds',t=>t.linuxCPU.join(', ')||'Unchecked'],['Memory',t=>t.hardwareNote||'Unchecked'],['Licence',t=>t.license||'Check project'],['Limitations',t=>t.caveat],['Reviewed',t=>t.checked],['Source',t=>t.source]];
   const table=document.createElement('table');
   for(const [name,get] of fields){
-    const row=table.insertRow();row.insertCell().textContent=name;
+    const row=table.insertRow();const header=document.createElement('th');header.scope='row';header.textContent=name;row.append(header);
     for(const t of list){
       const cell=row.insertCell();
       if(name==='Source'){const a=document.createElement('a');a.href=get(t);a.textContent='Evidence ↗';cell.append(a)}
@@ -55,10 +55,10 @@ export function setup(tools){
  function toggle(id){selected=selected.includes(id)?selected.filter(i=>i!==id):[...selected,id].slice(0,3);sync()}
  function profile(t){
   show(t.name);
-  for(const text of [t.description,'Platforms · '+t.platforms.join(', '),t.caveat,'Licence · '+(t.license||'Check the official project for exact terms'),'Source reviewed '+t.checked+(Date.now()-Date.parse(t.checked)>90*86400000?' · Due for review':'')]){
+  for(const text of [t.description,'Platforms · '+t.platforms.join(', '),t.caveat,...(t.hardwareNote?[t.hardwareNote]:[]),'Licence · '+(t.license||'Check the official project for exact terms'),'Source reviewed '+t.checked+(Date.now()-Date.parse(t.checked)>90*86400000?' · Due for review':'')]){
    const p=document.createElement('p');p.textContent=text;body.append(p);
   }
-  for(const [text,href] of [['Official site',t.website],['Evidence',t.source],['Report a problem','https://github.com/ojasverma112-ux/Open-access-/issues/new?title='+encodeURIComponent('Listing correction — '+t.name)]]){
+  for(const [text,href] of [['Project',t.website],['Licence record',t.licenseSource],...(t.officialDownload?[['Downloads',t.officialDownload]]:[]),['Evidence',t.source],['Report a problem','https://github.com/ojasverma112-ux/Open-access-/issues/new?title='+encodeURIComponent('Listing correction — '+t.name)]]){
     const a=document.createElement('a');a.textContent=text+' ↗ ';a.href=href;body.append(a)
   }
  }
@@ -66,25 +66,25 @@ export function setup(tools){
  dialog.onclose=()=>{const u=new URL(location.href);u.searchParams.delete('tool');history.replaceState(null,'',u)};
  $('kit').onclick=()=>{
   show('Build your toolkit');
-  body.innerHTML='<label>Goal <select id="goal"></select></label> <label>Computer <select id="os"></select></label><div id="picks"></div><button id="keep">Save toolkit</button> <button id="download">Download checklist</button><p id="feedback" role="status"></p>';
+  body.innerHTML='<label>Goal <select id="goal"></select></label> <label>Computer <select id="os"></select></label><label>Prefer <select id="pref"><option value="">Featured</option><option value="beginner">Beginner picks</option><option value="offline">Offline apps</option></select></label><div id="picks"></div><button id="keep">Save toolkit</button> <button id="download">Download checklist</button><p id="feedback" role="status"></p>';
   for(const g of Object.keys(plans))$('goal').add(new Option(g));
   for(const os of ['Windows','macOS','Linux'])$('os').add(new Option(os));
   function generate(){
    const key='kit.'+$('goal').value+'.'+$('os').value;
    const prior=(storage(key)||'').split(',');
    $('picks').replaceChildren();$('feedback').textContent='';
-   for(const [reason,items] of choices(tools,$('goal').value,$('os').value)){
+   for(const [reason,items] of choices(tools,$('goal').value,$('os').value,$('pref').value)){
     const row=document.createElement('section'),sel=document.createElement('select'),note=document.createElement('p');
     row.append(reason+' ',sel,note);sel.setAttribute('aria-label',reason);
-    for(const t of items)sel.add(new Option(t.name,t.id,false,prior.includes(t.id)));
-    sel.onchange=()=>{const t=byId(sel.value);note.textContent=t.description+' '+t.caveat;$('feedback').textContent=''};
+    for(const t of items)sel.add(new Option(t.name,t.id,false,!$('pref').value&&prior.includes(t.id)));
+    sel.onchange=()=>{const t=byId(sel.value);note.textContent=($('pref').value&&!t[$('pref').value]?'Preference unconfirmed. ':'')+t.description+' '+t.caveat;$('feedback').textContent=''};
     sel.onchange();$('picks').append(row)
    }
    const picks=()=>Array.from($('picks').querySelectorAll('select'),s=>s.value);
    $('keep').onclick=()=>{const value=picks().join(',');storage(key,value);$('feedback').textContent=storage(key)===value?'Saved for this goal and computer.':'Could not save. Download a copy.'};
    $('download').onclick=()=>saveFile('toolkit.txt',picks().map(id=>'[ ] '+byId(id).name+' '+byId(id).website).join('\n'));
   }
-  $('goal').onchange=$('os').onchange=generate;generate();
+  $('pref').onchange=$('goal').onchange=$('os').onchange=generate;generate();
  };
  $('theme').onclick=()=>{document.documentElement.classList.toggle('dark');storage('theme',document.documentElement.className)};
  document.documentElement.className=storage('theme')==='dark'?'dark':'';
