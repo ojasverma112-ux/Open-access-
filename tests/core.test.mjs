@@ -10,7 +10,7 @@ test('catalogue has unique IDs and complete, valid records', () => {
     for (const k of ['name','description','caveat','checked']) assert.ok(t[k]);
     assert.ok(categories.includes(t.category));
     assert.ok(t.platforms.length && t.platforms.every(x => platforms.includes(x)));
-    assert.ok(t.tasks.length && t.alternatives.length);
+    assert.ok(t.tasks.length && Array.isArray(t.alternatives));
     assert.ok(normalizeHttpsUrl(t.website) && normalizeHttpsUrl(t.source));
     assert.match(t.checked, /^\d{4}-\d{2}-\d{2}$/);
   }

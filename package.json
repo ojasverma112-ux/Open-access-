@@ -1,14 +1,16 @@
 {
   "name": "openaccess",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "A lightweight directory of open-source desktop software.",
   "type": "module",
   "scripts": {
     "start": "python3 -m http.server 8000",
     "test": "node --test tests/*.test.mjs",
-    "check": "node --check src/app.mjs && node --check src/catalog.mjs && node --check src/core.mjs && npm test"
+    "check": "node --check src/app.mjs && node --check src/desk.mjs && node --check src/extras.mjs && npm test"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22"
+  },
   "license": "MIT"
 }

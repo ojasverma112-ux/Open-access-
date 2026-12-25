@@ -15,40 +15,28 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="#" aria-label="OpenAccess home"><span class="brand-mark" aria-hidden="true">oa.</span> openaccess</a>
-      <nav aria-label="Main navigation">
-        <a href="#directory">Directory</a><a href="#about">About</a><a href="https://github.com/ojasverma112-ux/Open-access-" target="_blank" rel="noopener noreferrer">Source code ↗</a>
-      </nav>
-      <button class="button secondary" id="nav-saved" type="button" aria-pressed="false">Saved <span id="saved-count">0</span></button>
+      <nav aria-label="Main navigation"><a href="#directory">Explore</a><a href="./desk.html">Utilities</a><a href="./guides.html">Guides</a><button id="kit">Build a toolkit</button><button id="compare">Compare</button><button id="theme" aria-label="Toggle dark mode">◐</button></nav>
+<button class="button secondary" id="nav-saved" type="button" aria-pressed="false">Saved <span id="saved-count">0</span></button>
     </div>
   </header>
   <main class="wrap">
-    <section class="hero">
-      <div>
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open-source software directory</p>
-        <h1>Good tools.<br><span>Open to everyone.</span></h1>
-        <p class="hero-copy">Discover free-to-download, open-source alternatives for learning, creating and getting things done. No account needed to explore.</p>
-        <a class="button primary" href="#directory">Find your next tool <span aria-hidden="true">↓</span></a>
-      </div>
-      <aside class="hero-aside" aria-label="Directory information">
-        <div class="hero-aside-top"><span>THE OPENACCESS CATALOGUE</span><span class="big-arrow" aria-hidden="true">↗</span></div>
-        <strong id="hero-count">15</strong>
-        <p>Carefully selected desktop apps</p>
-        <div class="hero-line"></div>
-        <span>Official project links · No affiliate links</span>
-      </aside>
-    </section>
-    <section id="directory" class="directory">
+    <dialog id="dialog" aria-labelledby="title"><button id="close">Close ×</button><h2 id="title"></h2><div id="body"></div></dialog>
+<section class="intro"><h1>Find free software <em>for your next project.</em></h1>
+<p>Explore <span id="hero-count"></span> open-source apps. Compare their limits or build a toolkit for your computer.</p></section>
+<p id="warning" role="status"></p>
+<section id="directory" class="directory">
       <div class="section-title"><div><h2>Explore software</h2><p>Search by what you need, or by a familiar paid product.</p></div><a class="text-link" href="#suggest">Suggest a resource ↗</a></div>
       <label class="sr-only" for="search">Search the directory</label>
-      <div class="search-field"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Try photo editing, Word or Python…" autocomplete="off"></div>
-      <div class="toolbar">
+      <div class="search-field"><span aria-hidden="true">⌕</span><input id="search" list="suggestions" type="search" placeholder="Try photo editing, Word or Python…" autocomplete="off"></div>
+      <datalist id="suggestions"></datalist><div class="toolbar">
         <div class="category-scroll" id="categories" aria-label="Category filters"></div>
         <div class="select-group"><label for="platform">Platform</label><select id="platform"><option value="All">All platforms</option></select></div>
         <div class="select-group"><label for="sort">Sort</label><select id="sort"><option value="recommended">Featured</option><option value="az">Name A–Z</option></select></div>
       </div>
-      <div class="results-bar"><p id="results" role="status" aria-live="polite"></p><button id="reset" type="button" class="text-link">Reset filters</button></div>
+      <label><input id="offline" type="checkbox"> Offline core tasks</label> <label><input id="beginner" type="checkbox"> Beginner picks</label>
+<div class="results-bar"><p id="results" role="status" aria-live="polite"></p><button id="reset" type="button" class="text-link">Reset filters</button></div>
       <div id="cards" class="cards"></div>
-      <noscript><p>Enable JavaScript to search and filter the catalogue. You can also read the <a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/src/catalog.mjs">source catalogue</a> without JavaScript.</p></noscript>
+      <noscript><p>Enable JavaScript to search and filter the catalogue. You can also read the <a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/catalog.json">source catalogue</a> without JavaScript.</p></noscript>
       <p class="fineprint">Listings refer to the free-to-download edition, not every optional service or store version. Compatibility and pricing may change. Always use the official site and review requirements before installing.</p>
     </section>
     <section class="contribute" id="suggest">
@@ -61,7 +49,7 @@
         <fieldset><legend>Supported platforms</legend><div class="checkboxes" id="tool-platforms"></div></fieldset>
         <label for="tool-description">What does it do?</label><textarea id="tool-description" name="description" minlength="15" maxlength="400" required rows="3"></textarea>
         <label for="tool-caveat">Limitations or optional costs</label><textarea id="tool-caveat" name="caveat" minlength="5" maxlength="300" required rows="2"></textarea>
-        <button class="button primary" type="submit">Download proposal (.json)</button>
+        <button class="button primary" type="submit">Download proposal (.json)</button><a class="text-link" href="https://github.com/ojasverma112-ux/Open-access-/issues/new?template=resource.yml">Submit for review on GitHub ↗</a>
         <p id="form-status" role="status" class="form-status" aria-live="polite"></p>
         <small>Do not include personal details, credentials or private information.</small>
       </form>
@@ -71,6 +59,6 @@
       <p>Links lead to third-party projects; their own policies, licences and requirements apply. The listed alternatives solve similar tasks, but are not necessarily exact replacements.</p>
     </section>
   </main>
-  <footer class="wrap footer"><a class="brand" href="#">openaccess</a><p>Built for learners and independent creators.</p><a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT licence ↗</a></footer>
+  <footer class="wrap footer"><a class="brand" href="#">openaccess</a><p><a href="./catalog.json" download>JSON</a> · <a href="./catalog.csv" download>CSV</a> · <a href="https://github.com/ojasverma112-ux/Open-access-">GitHub ↗</a></p><a href="https://github.com/ojasverma112-ux/Open-access-/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT licence ↗</a></footer>
 </body>
 </html>

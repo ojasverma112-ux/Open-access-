@@ -1,0 +1,2139 @@
+[
+  {
+    "id": "libreoffice",
+    "name": "LibreOffice",
+    "category": "Productivity",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Write documents, work with spreadsheets and create presentations in one desktop suite.",
+    "tasks": [
+      "Documents",
+      "Spreadsheets",
+      "Presentations"
+    ],
+    "alternatives": [
+      "Microsoft Office",
+      "Word",
+      "Excel",
+      "PowerPoint"
+    ],
+    "caveat": "Complex documents created in other office suites may display differently.",
+    "website": "https://www.libreoffice.org/",
+    "source": "https://www.libreoffice.org/who-are-we/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": true,
+    "license": "MPL-2.0"
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "category": "Design",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Edit photographs, combine images and create graphics with layer-based tools.",
+    "tasks": [
+      "Photo editing",
+      "Graphics"
+    ],
+    "alternatives": [
+      "Photoshop"
+    ],
+    "caveat": "Its interface and project formats differ from other image editors.",
+    "website": "https://www.gimp.org/",
+    "source": "https://www.gimp.org/about/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": "GPL"
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "category": "Design",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Make digital illustrations, paintings and comics with customizable brushes.",
+    "tasks": [
+      "Drawing",
+      "Painting",
+      "Illustration"
+    ],
+    "alternatives": [
+      "Photoshop",
+      "Clip Studio Paint"
+    ],
+    "caveat": "Paid store editions can coexist with the no-cost desktop download.",
+    "website": "https://krita.org/",
+    "source": "https://krita.org/en/download/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": "GPL-3.0"
+  },
+  {
+    "id": "inkscape",
+    "name": "Inkscape",
+    "category": "Design",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Create scalable logos, diagrams and illustrations using vector graphics.",
+    "tasks": [
+      "Vector art",
+      "Logos",
+      "Diagrams"
+    ],
+    "alternatives": [
+      "Illustrator"
+    ],
+    "caveat": "Check fonts and SVG compatibility when exchanging files.",
+    "website": "https://inkscape.org/",
+    "source": "https://inkscape.org/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "Design",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Model, animate and render three-dimensional scenes.",
+    "tasks": [
+      "3D modelling",
+      "Animation",
+      "Rendering"
+    ],
+    "alternatives": [
+      "Maya",
+      "Cinema 4D"
+    ],
+    "caveat": "Large scenes can require substantial graphics and memory resources.",
+    "website": "https://www.blender.org/",
+    "source": "https://www.blender.org/about/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": "GPL"
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "category": "Design",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Create dimensioned 3D models and editable technical designs.",
+    "tasks": [
+      "CAD",
+      "3D modelling",
+      "Technical drawing"
+    ],
+    "alternatives": [
+      "Fusion 360",
+      "SolidWorks"
+    ],
+    "caveat": "Commercial CAD file compatibility and workflows vary.",
+    "website": "https://www.freecad.org/",
+    "source": "https://www.freecad.org/",
+    "checked": "2026-12-25",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "category": "Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Record, trim and edit audio files for projects, podcasts or schoolwork.",
+    "tasks": [
+      "Audio editing",
+      "Recording"
+    ],
+    "alternatives": [
+      "Adobe Audition"
+    ],
+    "caveat": "Optional cloud storage and third-party services can cost extra.",
+    "website": "https://www.audacityteam.org/",
+    "source": "https://www.audacityteam.org/faq/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": "GPL"
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "category": "Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Cut clips, arrange timelines and export videos with effects.",
+    "tasks": [
+      "Video editing",
+      "Timeline editing"
+    ],
+    "alternatives": [
+      "Premiere Pro",
+      "Final Cut Pro"
+    ],
+    "caveat": "Advanced effects and large projects may need a powerful computer.",
+    "website": "https://shotcut.org/",
+    "source": "https://www.shotcut.org/download/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdenlive",
+    "name": "Kdenlive",
+    "category": "Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Edit multi-track video projects with titles, transitions and audio controls.",
+    "tasks": [
+      "Video editing",
+      "Titles"
+    ],
+    "alternatives": [
+      "Premiere Pro",
+      "Final Cut Pro"
+    ],
+    "caveat": "Available codecs and hardware support can vary by platform.",
+    "website": "https://kdenlive.org/",
+    "source": "https://docs.kdenlive.org/en/getting_started/introduction.html",
+    "checked": "2026-12-25",
+    "offline": null,
+    "beginner": false,
+    "license": "GPL"
+  },
+  {
+    "id": "obs",
+    "name": "OBS Studio",
+    "category": "Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Record your screen, microphone and selected windows into local video files.",
+    "tasks": [
+      "Screen recording",
+      "Tutorials"
+    ],
+    "alternatives": [
+      "Camtasia"
+    ],
+    "caveat": "Recording quality depends on your computer and settings.",
+    "website": "https://obsproject.com/",
+    "source": "https://obsproject.com/",
+    "checked": "2026-12-25",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "joplin",
+    "name": "Joplin",
+    "category": "Productivity",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "description": "Organize notes and to-do items in notebooks, using Markdown and local storage.",
+    "tasks": [
+      "Notes",
+      "Organization"
+    ],
+    "alternatives": [
+      "Evernote",
+      "OneNote"
+    ],
+    "caveat": "Joplin Cloud is optional and may require a paid subscription.",
+    "website": "https://joplinapp.org/",
+    "source": "https://joplinapp.org/help/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "anki",
+    "name": "Anki (desktop)",
+    "category": "Study",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Review flashcards with spaced repetition and study schedules.",
+    "tasks": [
+      "Flashcards",
+      "Revision"
+    ],
+    "alternatives": [
+      "Quizlet"
+    ],
+    "caveat": "The desktop version is free; related mobile apps have different pricing.",
+    "website": "https://apps.ankiweb.net/",
+    "source": "https://apps.ankiweb.net/",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "stellarium",
+    "name": "Stellarium",
+    "category": "Study",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Explore a realistic map of the night sky and learn about astronomy.",
+    "tasks": [
+      "Astronomy",
+      "Science"
+    ],
+    "alternatives": [
+      "Starry Night"
+    ],
+    "caveat": "The desktop edition is the focus of this listing; mobile versions differ.",
+    "website": "https://stellarium.org/",
+    "source": "https://stellarium.org/",
+    "checked": "2026-12-25",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "thonny",
+    "name": "Thonny",
+    "category": "Coding",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Learn Python in a beginner-oriented editor with step-by-step debugging.",
+    "tasks": [
+      "Python",
+      "Programming",
+      "Debugging"
+    ],
+    "alternatives": [
+      "PyCharm"
+    ],
+    "caveat": "Designed for learning rather than large or complex development workflows.",
+    "website": "https://thonny.org/",
+    "source": "https://github.com/thonny/thonny/blob/master/LICENSE.txt",
+    "checked": "2026-12-25",
+    "offline": true,
+    "beginner": true,
+    "license": "MIT"
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "category": "Coding",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Write and explore code in a community-built distribution of the VS Code editor.",
+    "tasks": [
+      "Code editing",
+      "Programming"
+    ],
+    "alternatives": [
+      "Visual Studio Code"
+    ],
+    "caveat": "Some extensions may be unavailable or use separate service terms.",
+    "website": "https://vscodium.com/",
+    "source": "https://vscodium.com/",
+    "checked": "2026-12-25",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "okular",
+    "name": "Okular",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Read and annotate PDF documents.",
+    "tasks": [
+      "Acrobat Reader"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/okular/",
+    "source": "https://apps.kde.org/okular/",
+    "checked": "2026-12-25",
+    "caveat": "Some forms need a different viewer.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "kcalc",
+    "name": "KCalc",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Calculate scientific expressions.",
+    "tasks": [
+      "Calculator"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kcalc/",
+    "source": "https://apps.kde.org/kcalc/",
+    "checked": "2026-12-25",
+    "caveat": "Choose a graphing app for plots.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Organize files across tabs.",
+    "tasks": [
+      "File Explorer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/dolphin/",
+    "source": "https://apps.kde.org/dolphin/",
+    "checked": "2026-12-25",
+    "caveat": "Desktop integration varies.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "ark",
+    "name": "Ark",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Open and create compressed archives.",
+    "tasks": [
+      "WinZip"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/ark/",
+    "source": "https://apps.kde.org/ark/",
+    "checked": "2026-12-25",
+    "caveat": "Some formats need extra packages.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "filelight",
+    "name": "Filelight",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Find large folders with a disk map.",
+    "tasks": [
+      "DaisyDisk"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/filelight/",
+    "source": "https://apps.kde.org/filelight/",
+    "checked": "2026-12-25",
+    "caveat": "Only readable folders appear.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kbackup",
+    "name": "KBackup",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Back up selected folders.",
+    "tasks": [
+      "Backup"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kbackup/",
+    "source": "https://apps.kde.org/kbackup/",
+    "checked": "2026-12-25",
+    "caveat": "Store copies separately from originals.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kcharselect",
+    "name": "KCharSelect",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Copy special characters and symbols.",
+    "tasks": [
+      "Character Map"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kcharselect/",
+    "source": "https://apps.kde.org/kcharselect/",
+    "checked": "2026-12-25",
+    "caveat": "Fonts determine available glyphs.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kfind",
+    "name": "KFind",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Find files by name and properties.",
+    "tasks": [
+      "File search"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kfind/",
+    "source": "https://apps.kde.org/kfind/",
+    "checked": "2026-12-25",
+    "caveat": "Large drives take longer.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "korganizer",
+    "name": "KOrganizer",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Plan events and recurring tasks.",
+    "tasks": [
+      "Calendar"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/korganizer/",
+    "source": "https://apps.kde.org/korganizer/",
+    "checked": "2026-12-25",
+    "caveat": "Sync needs configuration.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "merkuro",
+    "name": "Merkuro",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Manage calendars and contacts.",
+    "tasks": [
+      "Calendar"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/merkuro/",
+    "source": "https://apps.kde.org/merkuro/",
+    "checked": "2026-12-25",
+    "caveat": "Sync providers vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "skanpage",
+    "name": "Skanpage",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Scan multiple pages into one PDF.",
+    "tasks": [
+      "Acrobat"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/skanpage/",
+    "source": "https://apps.kde.org/skanpage/",
+    "checked": "2026-12-25",
+    "caveat": "Requires a compatible scanner.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "skanlite",
+    "name": "Skanlite",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Capture images from a scanner.",
+    "tasks": [
+      "Image Capture"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/skanlite/",
+    "source": "https://apps.kde.org/skanlite/",
+    "checked": "2026-12-25",
+    "caveat": "Check scanner support first.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "spectacle",
+    "name": "Spectacle",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Capture screenshots of windows or regions.",
+    "tasks": [
+      "Snagit"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/spectacle/",
+    "source": "https://apps.kde.org/spectacle/",
+    "checked": "2026-12-25",
+    "caveat": "Capture permissions vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kclock",
+    "name": "Clock",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Set alarms and countdown timers.",
+    "tasks": [
+      "Clock"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kclock/",
+    "source": "https://apps.kde.org/kclock/",
+    "checked": "2026-12-25",
+    "caveat": "Keep the device awake.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "krename",
+    "name": "KRename",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Rename batches of files.",
+    "tasks": [
+      "File management"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/krename/",
+    "source": "https://apps.kde.org/krename/",
+    "checked": "2026-12-25",
+    "caveat": "Preview changes before applying.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "krusader",
+    "name": "Krusader",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Manage folders in two parallel panes.",
+    "tasks": [
+      "Total Commander"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/krusader/",
+    "source": "https://apps.kde.org/krusader/",
+    "checked": "2026-12-25",
+    "caveat": "Designed for keyboard-heavy workflows.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "marknote",
+    "name": "Marknote",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Organize rich text notes in notebooks.",
+    "tasks": [
+      "OneNote"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/marknote/",
+    "source": "https://apps.kde.org/marknote/",
+    "checked": "2026-12-25",
+    "caveat": "Check formatting when exporting.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "klevernotes",
+    "name": "KleverNotes",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Write and organize Markdown notes.",
+    "tasks": [
+      "Obsidian"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/klevernotes/",
+    "source": "https://apps.kde.org/klevernotes/",
+    "checked": "2026-12-25",
+    "caveat": "Markdown extensions vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "calligra",
+    "name": "Calligra",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Prepare documents and slides.",
+    "tasks": [
+      "Microsoft Office"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/calligra/",
+    "source": "https://apps.kde.org/calligra/",
+    "checked": "2026-12-25",
+    "caveat": "Check imported layouts.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kaddressbook",
+    "name": "KAddressBook",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Organize contacts.",
+    "tasks": [
+      "Contacts"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kaddressbook/",
+    "source": "https://apps.kde.org/kaddressbook/",
+    "checked": "2026-12-25",
+    "caveat": "Keep address books private.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "akregator",
+    "name": "Akregator",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Read RSS news feeds.",
+    "tasks": [
+      "Feedly"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/akregator/",
+    "source": "https://apps.kde.org/akregator/",
+    "checked": "2026-12-25",
+    "caveat": "Needs accessible feeds.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kontact",
+    "name": "Kontact",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Combine email and calendar workflows.",
+    "tasks": [
+      "Outlook"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kontact/",
+    "source": "https://apps.kde.org/kontact/",
+    "checked": "2026-12-25",
+    "caveat": "Account setup required for email.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "khelpcenter",
+    "name": "Help Center",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Search installed KDE manuals.",
+    "tasks": [
+      "Documentation"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/khelpcenter/",
+    "source": "https://apps.kde.org/khelpcenter/",
+    "checked": "2026-12-25",
+    "caveat": "Manuals depend on installed packages.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdf",
+    "name": "KDiskFree",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Check available disk space.",
+    "tasks": [
+      "Storage"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdf/",
+    "source": "https://apps.kde.org/kdf/",
+    "checked": "2026-12-25",
+    "caveat": "Shows volumes rather than individual files.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdeconnect",
+    "name": "KDE Connect",
+    "category": "Productivity",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Share files between paired devices.",
+    "tasks": [
+      "File transfer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdeconnect/",
+    "source": "https://apps.kde.org/kdeconnect/",
+    "checked": "2026-12-25",
+    "caveat": "Pair only trusted devices.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "plasma-systemmonitor",
+    "name": "Plasma System Monitor",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Review memory and processor usage.",
+    "tasks": [
+      "Task Manager"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/plasma-systemmonitor/",
+    "source": "https://apps.kde.org/plasma-systemmonitor/",
+    "checked": "2026-12-25",
+    "caveat": "Available sensors vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "francis",
+    "name": "Francis",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Alternate focus sessions and breaks.",
+    "tasks": [
+      "Study timer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/francis/",
+    "source": "https://apps.kde.org/francis/",
+    "checked": "2026-12-25",
+    "caveat": "Keep notifications enabled for alerts.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "itinerary",
+    "name": "KDE Itinerary",
+    "category": "Productivity",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Organize travel reservations.",
+    "tasks": [
+      "Trip planner"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/itinerary/",
+    "source": "https://apps.kde.org/itinerary/",
+    "checked": "2026-12-25",
+    "caveat": "Check imported times against tickets.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kalgebra",
+    "name": "KAlgebra",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Plot functions and evaluate algebra.",
+    "tasks": [
+      "Graphing calculator"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kalgebra/",
+    "source": "https://apps.kde.org/kalgebra/",
+    "checked": "2026-12-25",
+    "caveat": "Check expression syntax.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kig",
+    "name": "Kig",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "description": "Explore geometry with movable constructions.",
+    "tasks": [
+      "Geometry"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kig/",
+    "source": "https://apps.kde.org/kig/",
+    "checked": "2026-12-25",
+    "caveat": "Designed for interactive diagrams.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kiten",
+    "name": "Kiten",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Look up Japanese words and kanji.",
+    "tasks": [
+      "Dictionary"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kiten/",
+    "source": "https://apps.kde.org/kiten/",
+    "checked": "2026-12-25",
+    "caveat": "Dictionary packages may vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kwordquiz",
+    "name": "WordQuiz",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Review vocabulary with flashcards.",
+    "tasks": [
+      "Quizlet"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kwordquiz/",
+    "source": "https://apps.kde.org/kwordquiz/",
+    "checked": "2026-12-25",
+    "caveat": "Prepare your own card set.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "marble",
+    "name": "Marble",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Explore maps on a virtual globe.",
+    "tasks": [
+      "Atlas"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/marble/",
+    "source": "https://apps.kde.org/marble/",
+    "checked": "2026-12-25",
+    "caveat": "New map tiles can need internet.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "parley",
+    "name": "Parley",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Practice vocabulary lists.",
+    "tasks": [
+      "Quizlet"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/parley/",
+    "source": "https://apps.kde.org/parley/",
+    "checked": "2026-12-25",
+    "caveat": "Language resources vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "step",
+    "name": "Step",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Explore simulated physics experiments.",
+    "tasks": [
+      "Physics"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/step/",
+    "source": "https://apps.kde.org/step/",
+    "checked": "2026-12-25",
+    "caveat": "Models simplify real conditions.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "cantor",
+    "name": "Cantor",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Work through math in interactive worksheets.",
+    "tasks": [
+      "Notebook"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/cantor/",
+    "source": "https://apps.kde.org/cantor/",
+    "checked": "2026-12-25",
+    "caveat": "Requires a supported calculation backend.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kmplot",
+    "name": "KmPlot",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "description": "Plot mathematical functions.",
+    "tasks": [
+      "Graphing calculator"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kmplot/",
+    "source": "https://apps.kde.org/kmplot/",
+    "checked": "2026-12-25",
+    "caveat": "Check syntax before plotting.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kgeography",
+    "name": "KGeography",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "description": "Practice identifying countries and regions.",
+    "tasks": [
+      "Geography"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kgeography/",
+    "source": "https://apps.kde.org/kgeography/",
+    "checked": "2026-12-25",
+    "caveat": "Maps may change over time.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "artikulate",
+    "name": "Artikulate",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Practice pronunciation with recordings.",
+    "tasks": [
+      "Language learning"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/artikulate/",
+    "source": "https://apps.kde.org/artikulate/",
+    "checked": "2026-12-25",
+    "caveat": "Requires language packs.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kanagram",
+    "name": "Kanagram",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Unscramble vocabulary puzzles.",
+    "tasks": [
+      "Word practice"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kanagram/",
+    "source": "https://apps.kde.org/kanagram/",
+    "checked": "2026-12-25",
+    "caveat": "Word lists vary by language.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "ktouch",
+    "name": "KTouch",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Practice keyboard typing.",
+    "tasks": [
+      "Typing tutor"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/ktouch/",
+    "source": "https://apps.kde.org/ktouch/",
+    "checked": "2026-12-25",
+    "caveat": "Choose a matching keyboard layout.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "klettres",
+    "name": "KLettres",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Learn letter sounds across languages.",
+    "tasks": [
+      "Language learning"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/klettres/",
+    "source": "https://apps.kde.org/klettres/",
+    "checked": "2026-12-25",
+    "caveat": "Needs audio output.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "rocs",
+    "name": "Rocs",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Study graph theory with nodes and edges.",
+    "tasks": [
+      "Graph theory"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/rocs/",
+    "source": "https://apps.kde.org/rocs/",
+    "checked": "2026-12-25",
+    "caveat": "For graphs of networks.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kbruch",
+    "name": "KBruch",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Practice fractions and arithmetic.",
+    "tasks": [
+      "Math practice"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kbruch/",
+    "source": "https://apps.kde.org/kbruch/",
+    "checked": "2026-12-25",
+    "caveat": "Focused on fractions.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "kalzium",
+    "name": "Kalzium",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Explore the periodic table.",
+    "tasks": [
+      "Chemistry"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kalzium/",
+    "source": "https://apps.kde.org/kalzium/",
+    "checked": "2026-12-25",
+    "caveat": "Check units when comparing elements.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "minuet",
+    "name": "Minuet",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Train musical listening skills.",
+    "tasks": [
+      "Ear training"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/minuet/",
+    "source": "https://apps.kde.org/minuet/",
+    "checked": "2026-12-25",
+    "caveat": "Requires audio output.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "ksudoku",
+    "name": "KSudoku",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Practice logic with number puzzles.",
+    "tasks": [
+      "Sudoku"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/ksudoku/",
+    "source": "https://apps.kde.org/ksudoku/",
+    "checked": "2026-12-25",
+    "caveat": "Difficulty varies by puzzle.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "picmi",
+    "name": "Picmi",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Solve picture logic puzzles.",
+    "tasks": [
+      "Nonograms"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/picmi/",
+    "source": "https://apps.kde.org/picmi/",
+    "checked": "2026-12-25",
+    "caveat": "Grid sizes vary.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "katomic",
+    "name": "KAtomic",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Solve molecule arrangement puzzles.",
+    "tasks": [
+      "Logic"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/katomic/",
+    "source": "https://apps.kde.org/katomic/",
+    "checked": "2026-12-25",
+    "caveat": "Puzzle rules simplify chemistry.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "knetwalk",
+    "name": "KNetWalk",
+    "category": "Study",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Connect tiles into a network.",
+    "tasks": [
+      "Logic"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/knetwalk/",
+    "source": "https://apps.kde.org/knetwalk/",
+    "checked": "2026-12-25",
+    "caveat": "Puzzle only.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "palapeli",
+    "name": "Palapeli",
+    "category": "Study",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Assemble digital jigsaw puzzles.",
+    "tasks": [
+      "Puzzles"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/palapeli/",
+    "source": "https://apps.kde.org/palapeli/",
+    "checked": "2026-12-25",
+    "caveat": "Large images need more memory.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kolourpaint",
+    "name": "KolourPaint",
+    "category": "Design",
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "description": "Draw and edit bitmap images.",
+    "tasks": [
+      "Paint"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kolourpaint/",
+    "source": "https://apps.kde.org/kolourpaint/",
+    "checked": "2026-12-25",
+    "caveat": "Limited advanced compositing.",
+    "offline": null,
+    "beginner": true,
+    "license": null
+  },
+  {
+    "id": "gwenview",
+    "name": "Gwenview",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Browse photos and make quick edits.",
+    "tasks": [
+      "Photos"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/gwenview/",
+    "source": "https://apps.kde.org/gwenview/",
+    "checked": "2026-12-25",
+    "caveat": "Use a full editor for complex work.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "digikam",
+    "name": "digiKam",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Organize and tag photo collections.",
+    "tasks": [
+      "Lightroom"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/digikam/",
+    "source": "https://apps.kde.org/digikam/",
+    "checked": "2026-12-25",
+    "caveat": "Large libraries take time to index.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kcolorchooser",
+    "name": "KColorChooser",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Sample and mix colours.",
+    "tasks": [
+      "Color picker"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kcolorchooser/",
+    "source": "https://apps.kde.org/kcolorchooser/",
+    "checked": "2026-12-25",
+    "caveat": "Display profiles affect appearance.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kphotoalbum",
+    "name": "KPhotoAlbum",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Tag and search local photos.",
+    "tasks": [
+      "Photo organizer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kphotoalbum/",
+    "source": "https://apps.kde.org/kphotoalbum/",
+    "checked": "2026-12-25",
+    "caveat": "Tagging takes initial effort.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "showfoto",
+    "name": "Showfoto",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Adjust individual photographs.",
+    "tasks": [
+      "Lightroom"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/showfoto/",
+    "source": "https://apps.kde.org/showfoto/",
+    "checked": "2026-12-25",
+    "caveat": "For single images.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kruler",
+    "name": "KRuler",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Measure on-screen pixel distances.",
+    "tasks": [
+      "Ruler"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kruler/",
+    "source": "https://apps.kde.org/kruler/",
+    "checked": "2026-12-25",
+    "caveat": "Display scaling affects measurements.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kgeotag",
+    "name": "KGeoTag",
+    "category": "Design",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Organize photo location metadata.",
+    "tasks": [
+      "Photo organizer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kgeotag/",
+    "source": "https://apps.kde.org/kgeotag/",
+    "checked": "2026-12-25",
+    "caveat": "Remove private location data before sharing.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "elisa",
+    "name": "Elisa",
+    "category": "Media",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Browse and play local music.",
+    "tasks": [
+      "Media player"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/elisa/",
+    "source": "https://apps.kde.org/elisa/",
+    "checked": "2026-12-25",
+    "caveat": "Library indexing takes time.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "haruna",
+    "name": "Haruna",
+    "category": "Media",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Watch local videos.",
+    "tasks": [
+      "Media player"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/haruna/",
+    "source": "https://apps.kde.org/haruna/",
+    "checked": "2026-12-25",
+    "caveat": "Codec availability varies.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "k3b",
+    "name": "K3b",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Create optical discs.",
+    "tasks": [
+      "Disc burning"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/k3b/",
+    "source": "https://apps.kde.org/k3b/",
+    "checked": "2026-12-25",
+    "caveat": "Requires a compatible drive.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "subtitlecomposer",
+    "name": "Subtitle Composer",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Time and edit video subtitles.",
+    "tasks": [
+      "Captions"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/subtitlecomposer/",
+    "source": "https://apps.kde.org/subtitlecomposer/",
+    "checked": "2026-12-25",
+    "caveat": "Check subtitle format before exporting.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kwave",
+    "name": "Kwave",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Record and trim audio waveforms.",
+    "tasks": [
+      "Audition"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kwave/",
+    "source": "https://apps.kde.org/kwave/",
+    "checked": "2026-12-25",
+    "caveat": "Check supported formats.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kamoso",
+    "name": "Kamoso",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Record webcam clips.",
+    "tasks": [
+      "Camera"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kamoso/",
+    "source": "https://apps.kde.org/kamoso/",
+    "checked": "2026-12-25",
+    "caveat": "Requires webcam access.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kaffeine",
+    "name": "Kaffeine",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Play videos and digital broadcasts.",
+    "tasks": [
+      "Media player"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kaffeine/",
+    "source": "https://apps.kde.org/kaffeine/",
+    "checked": "2026-12-25",
+    "caveat": "Broadcast features require hardware.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "krecorder",
+    "name": "Recorder",
+    "category": "Media",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Record voice notes.",
+    "tasks": [
+      "Voice recorder"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/krecorder/",
+    "source": "https://apps.kde.org/krecorder/",
+    "checked": "2026-12-25",
+    "caveat": "Requires microphone permission.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kasts",
+    "name": "Kasts",
+    "category": "Media",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Organize podcast feeds.",
+    "tasks": [
+      "Podcasts"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kasts/",
+    "source": "https://apps.kde.org/kasts/",
+    "checked": "2026-12-25",
+    "caveat": "New episodes need a connection.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kate",
+    "name": "Kate",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Edit source files side by side.",
+    "tasks": [
+      "Sublime Text"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kate/",
+    "source": "https://apps.kde.org/kate/",
+    "checked": "2026-12-25",
+    "caveat": "Language features may need plugins.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kompare",
+    "name": "Kompare",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Review differences between text files.",
+    "tasks": [
+      "Diff viewer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kompare/",
+    "source": "https://apps.kde.org/kompare/",
+    "checked": "2026-12-25",
+    "caveat": "Designed for plain text.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdiff3",
+    "name": "KDiff3",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Compare and merge file revisions.",
+    "tasks": [
+      "Beyond Compare"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdiff3/",
+    "source": "https://apps.kde.org/kdiff3/",
+    "checked": "2026-12-25",
+    "caveat": "Review conflicts manually.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdevelop",
+    "name": "KDevelop",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Develop and debug software projects.",
+    "tasks": [
+      "IDE"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdevelop/",
+    "source": "https://apps.kde.org/kdevelop/",
+    "checked": "2026-12-25",
+    "caveat": "Compilers are separate.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "lokalize",
+    "name": "Lokalize",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Translate software interface strings.",
+    "tasks": [
+      "Translation editor"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/lokalize/",
+    "source": "https://apps.kde.org/lokalize/",
+    "checked": "2026-12-25",
+    "caveat": "Requires translation files.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "umbrello",
+    "name": "Umbrello",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "description": "Draw UML software diagrams.",
+    "tasks": [
+      "Visio"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/umbrello/",
+    "source": "https://apps.kde.org/umbrello/",
+    "checked": "2026-12-25",
+    "caveat": "Check export compatibility.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kcachegrind",
+    "name": "KCachegrind",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Inspect program profiling results.",
+    "tasks": [
+      "Profiler"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kcachegrind/",
+    "source": "https://apps.kde.org/kcachegrind/",
+    "checked": "2026-12-25",
+    "caveat": "Requires profiling data.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kgraphviewer",
+    "name": "KGraphViewer",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "View Graphviz DOT diagrams.",
+    "tasks": [
+      "Graph viewer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kgraphviewer/",
+    "source": "https://apps.kde.org/kgraphviewer/",
+    "checked": "2026-12-25",
+    "caveat": "Requires DOT input.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kwrite",
+    "name": "KWrite",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Edit plain text and code.",
+    "tasks": [
+      "Notepad"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kwrite/",
+    "source": "https://apps.kde.org/kwrite/",
+    "checked": "2026-12-25",
+    "caveat": "Limited project management.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdesvn",
+    "name": "kdesvn",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Manage Subversion working copies.",
+    "tasks": [
+      "Version control"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdesvn/",
+    "source": "https://apps.kde.org/kdesvn/",
+    "checked": "2026-12-25",
+    "caveat": "For SVN projects.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "heaptrack",
+    "name": "Heaptrack",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Study memory allocation in programs.",
+    "tasks": [
+      "Profiler"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/heaptrack/",
+    "source": "https://apps.kde.org/heaptrack/",
+    "checked": "2026-12-25",
+    "caveat": "Tracing adds overhead.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kuiviewer",
+    "name": "KUIViewer",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Preview Qt interface layouts.",
+    "tasks": [
+      "Qt Designer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kuiviewer/",
+    "source": "https://apps.kde.org/kuiviewer/",
+    "checked": "2026-12-25",
+    "caveat": "Requires compatible UI files.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "konsole",
+    "name": "Konsole",
+    "category": "Coding",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Run a local command shell.",
+    "tasks": [
+      "Terminal"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/konsole/",
+    "source": "https://apps.kde.org/konsole/",
+    "checked": "2026-12-25",
+    "caveat": "Commands depend on the shell.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "yakuake",
+    "name": "Yakuake",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Access a drop-down terminal.",
+    "tasks": [
+      "Terminal"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/yakuake/",
+    "source": "https://apps.kde.org/yakuake/",
+    "checked": "2026-12-25",
+    "caveat": "Requires desktop shortcut support.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "kdebugsettings",
+    "name": "KDebugSettings",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Configure Qt logging categories.",
+    "tasks": [
+      "Developer logging"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/kdebugsettings/",
+    "source": "https://apps.kde.org/kdebugsettings/",
+    "checked": "2026-12-25",
+    "caveat": "Applies to Qt applications.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "ksystemlog",
+    "name": "KSystemLog",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Read local system logs.",
+    "tasks": [
+      "Log viewer"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/ksystemlog/",
+    "source": "https://apps.kde.org/ksystemlog/",
+    "checked": "2026-12-25",
+    "caveat": "Some logs require permission.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  },
+  {
+    "id": "okteta",
+    "name": "Okteta",
+    "category": "Coding",
+    "platforms": [
+      "Linux"
+    ],
+    "description": "Inspect binary file contents.",
+    "tasks": [
+      "Hex editor"
+    ],
+    "alternatives": [],
+    "website": "https://apps.kde.org/okteta/",
+    "source": "https://apps.kde.org/okteta/",
+    "checked": "2026-12-25",
+    "caveat": "Work on copies of files.",
+    "offline": null,
+    "beginner": false,
+    "license": null
+  }
+]

@@ -14,7 +14,7 @@ Each listing describes a freely available edition; optional cloud services, stor
 
 ## Run locally
 
-Requirements: Python 3 to serve the site, and Node.js 20+ for tests. There are no npm dependencies, accounts, API keys or build steps.
+Requirements: Python 3 to serve the site, and Node.js 22+ for tests. There are no npm dependencies, accounts, API keys or build steps.
 
 ```bash
 python3 -m http.server 8000
@@ -34,12 +34,12 @@ The check parses the JavaScript modules and runs unit tests for catalogue integr
 
 ## Data
 
-The catalogue lives in `src/catalog.mjs`, which exports a plain JavaScript array. It is intentionally easy to extend or reuse. Look for each entry's official `source` and `checked` date; that is the date the source description was reviewed, not a guarantee of current download availability or the result of installing every app. Confirm details on the official project pages before use.
+The catalogue lives in `catalog.json`, which contains a JSON array. It is intentionally easy to extend or reuse. Look for each entry's official `source` and `checked` date; that is the date the source description was reviewed, not a guarantee of current download availability or the result of installing every app. Confirm details on the official project pages before use.
 
 ```text
 index.html             Page markup
 styles.css             Responsive styles
-src/catalog.mjs        Resource records and category definitions
+catalog.json        Resource records and category definitions
 src/core.mjs           Search, saved-tool and proposal logic
 src/app.mjs            Interactive page
 tests/core.test.mjs    Dependency-free tests
@@ -64,3 +64,13 @@ Report a security issue privately if a private reporting channel is available on
 ## Licence
 
 [MIT](LICENSE). Third-party product names belong to their respective owners; OpenAccess is independent and unaffiliated with the listed projects.
+
+## Version 2
+
+Choose a platform first. This collection includes many Linux applications from the [KDE directory](https://apps.kde.org/). Platforms are a conservative subset of available builds. Check the linked project for release status, exact licensing, hardware and OS requirements. An empty licence field means the exact licence has yet to be recorded. Offline picks refer to common local tasks after installation. Beginner picks are editorial suggestions.
+
+Select Compare on up to three cards. Share the URL or export a text table. Use Build a toolkit to pick a goal and desktop OS. Save one kit per goal and platform in this browser, or download a checklist. Search terms and selected comparisons appear in shared URLs. Bookmarks stay local.
+
+[Utilities](desk.html) run locally, including a basic Markdown preview and a JSON formatter using JavaScript number precision. [First projects](guides.html) walk through five common tasks.
+
+Run browser checks with Python Playwright, Chromium and WebKit installed using `python3 tests/browser.py`. The workflow runs this after unit tests. Emulated screen sizes cannot establish physical device compatibility.

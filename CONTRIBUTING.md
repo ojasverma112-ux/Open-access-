@@ -4,7 +4,7 @@ Thank you for helping make useful software easier to discover.
 
 ## Resource entries
 
-Open `src/catalog.mjs` and follow the existing record format. Include:
+Open `catalog.json` and follow the existing record format. Include:
 
 - A unique lowercase ID, name, category and supported platforms.
 - A concise, original description and a few task keywords.
@@ -26,3 +26,10 @@ Focus on independently maintained, freely available open-source software appropr
 5. Explain what you changed, what you verified, and any remaining limitations in the pull request.
 
 See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Report listing errors through a GitHub issue; never post credentials or sensitive personal information.
+
+## Review checklist
+
+- Check the project and source links, exact edition and platform evidence. Reject duplicates by URL, ID and name.
+- Leave unconfirmed offline or licence fields null. Use an empty alternatives array if no close match exists.
+- Check external links manually and refresh dates individually. Revisit entries after 90 days. Report broken links through the listing page.
+- Regenerate the CSV with `python3 export.py` and run the checks before merging.
